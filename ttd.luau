@@ -1,5 +1,3 @@
--- discord.gg/syncrypt
-
 do
 local _clientState = { Dead = false, Owner = false, Premium = false }
 -- The loader passes its session context; Owner and Premium are the backend's signed claims.
